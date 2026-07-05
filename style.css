@@ -1,0 +1,525 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.wrapper {
+    width: 100%;
+    height: auto;
+}
+
+.container {
+    width: 100%;
+    height: 85%;
+    margin: 0 auto;
+}
+
+.section1 {
+    width: 100%;
+    height: 100vh;
+    background-color: red;
+    padding-top: 30px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.logo1 {
+    width: 50px;
+    height: 50px;
+}
+
+.items>.borde1 {
+    width: 2px;
+    height: 50px;
+    background-color: #a1a1a1;
+}
+
+.items {
+    height: 40px;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    justify-content: center;
+}
+
+.logo2 {
+    width: 50px;
+    height: 50px;
+}
+
+.top {
+    display: flex;
+    align-items: center;
+    margin-top: 50px;
+    color: #fff;
+    justify-content: space-around;
+}
+
+.right>p:nth-child(1) {
+    font-size: 20px;
+}
+
+.right>h1 {
+    width: 250px;
+    font-size: 65px;
+}
+
+.aaa {
+    font-size: 25px;
+    display: flex;
+    gap: 1rem;
+}
+
+.border {
+    width: 2px;
+    height: 28px;
+    background-color: #a1a1a1;
+}
+
+.right>button {
+    width: 150px;
+    height: 40px;
+    border: none;
+    margin-top: 20px;
+    border-radius: 20px;
+}
+
+.section2 {
+    margin: 0 auto;
+
+}
+
+.box8 {
+    width: 100px;
+    height: 100px;
+    z-index: 1;
+    position: absolute;
+    margin: 0 auto;
+    margin-left: 200px;
+
+}
+
+.box9 {
+    width: 100px;
+    height: 100px;
+    z-index: 3;
+    position: relative;
+    left: 430px;
+    bottom: 100px;
+
+}
+
+
+.box10 {
+    width: 100px;
+    height: 100px;
+    z-index: 2;
+    position: relative;
+    left: 970px;
+    bottom: 90px;
+}
+
+.gool {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.box90 {
+    width: 50px;
+    height: 50px;
+    background-color: white;
+    border-radius: 50px;
+
+
+}
+
+.section3 {
+    margin: 0 auto;
+    display: flex;
+    margin-top: 100px;
+
+    justify-content: space-around;
+    align-items: center;
+}
+
+.uzb>h2 {
+    width: 220px;
+    padding-top: 150px;
+
+}
+
+.mbappe {
+    margin-top: 20px;
+
+
+}
+
+.right5 > img{
+    width: 250px;
+    margin-top: 100px;
+    margin-right: 90px;
+    
+}
+
+.section4{
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.navbahor > p {
+    width: 297px;
+}
+
+.navbahor >  h1{
+    padding-top: 100px;
+}
+
+.messi{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 190px;
+    position: relative;
+}
+
+.pepsi{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 100px;
+    
+}
+
+.yamal{
+    width: 250px;
+    margin: 250px;
+    padding-bottom: 150px;
+    margin: 250px;
+}
+ .jrr{
+    width: 550px;
+    height: 250px;
+    position: relative;
+    margin-left: 400px;
+    background-color: pink;
+    border-radius: 44px;
+    border: none;
+    margin-bottom: 100px;
+ }
+
+ .non{
+     /* display: flex; */
+     text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+ }
+
+ 
+
+.bek{
+    width: 200px;
+    height: 50px;
+    border-radius: 20px;
+    background-color: red;
+    position: absolute;
+    left: 300px;
+    bottom: 100px;
+}
+
+.cola input{
+    width: 200px;
+    height: 50px;
+    border: none;
+    margin-bottom: 110px;
+}
+
+.salah {
+    width: 1521px;
+    height: 150px;
+    background-color: darkred;
+    margin: 0 auto;
+}
+
+.login{
+    position: relative;
+    top: 50px;
+    margin: 0 auto;
+    
+}
+
+.navbar2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.logo33 {
+    width: 50px;
+    height: 50px;
+}
+
+.items5>.borde1 {
+    width: 2px;
+    height: 50px;
+    background-color: #a1a1a1;
+}
+
+.items5 {
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+    gap: 0.5rem;
+}
+
+.logo33 {
+    width: 50px;
+    height: 50px;
+    margin-top: 50px;
+}
+
+
+/* ===========================
+   Tablet (992px)
+=========================== */
+
+@media (max-width: 992px) {
+
+    .navbar,
+    .top,
+    .section3,
+    .pepsi,
+    .navbar2 {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .right h1 {
+        width: 100%;
+        font-size: 45px;
+    }
+
+    .box8,
+    .box9,
+    .box10 {
+        position: static;
+        margin: 20px auto;
+        display: flex;
+        justify-content: center;
+    }
+
+    .messi {
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+
+    .yamal {
+        margin: 20px;
+        padding-bottom: 30px;
+        text-align: center;
+    }
+
+    .jrr {
+        width: 90%;
+        height: auto;
+        margin: 50px auto;
+        padding: 30px;
+    }
+
+    .bek {
+        position: static;
+        width: 180px;
+        margin: 20px auto 0;
+    }
+
+    .salah {
+        width: 100%;
+    }
+
+    .right5 img {
+        width: 300px;
+        margin: 0;
+    }
+
+}
+
+/* ===========================
+   Mobile (768px)
+=========================== */
+
+@media (max-width:768px) {
+
+    .section1 {
+        height: auto;
+        padding-bottom: 50px;
+    }
+
+    .top {
+        flex-direction: column;
+    }
+
+    .left img {
+        width: 300px;
+    }
+
+    .right h1 {
+        font-size: 38px;
+        width: 100%;
+    }
+
+    .right p {
+        text-align: center;
+    }
+
+    .aaa {
+        justify-content: center;
+    }
+
+    .right button {
+        display: block;
+        margin: 20px auto;
+    }
+
+    .section3 {
+        flex-direction: column;
+        margin-top: 50px;
+    }
+
+    .uzb h2 {
+        width: 100%;
+        padding-top: 20px;
+        text-align: center;
+    }
+
+    .right5 img {
+        width: 250px;
+        margin: 30px auto;
+        display: block;
+    }
+
+    .messi {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .messi img {
+        width: 250px;
+    }
+
+    .pepsi {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .jr img {
+        width: 300px;
+    }
+
+    .yamal {
+        width: 100%;
+        margin: 20px auto;
+        padding: 0;
+    }
+
+    .jrr {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .cola input {
+        width: 100%;
+    }
+
+    .bek {
+        width: 150px;
+        height: 45px;
+        margin: 20px auto;
+    }
+
+    .navbar,
+    .navbar2 {
+        gap: 20px;
+    }
+
+    .items,
+    .items5 {
+        flex-wrap: wrap;
+    }
+
+    .salah {
+        width: 100%;
+        height: auto;
+        padding: 30px 0;
+    }
+
+}
+
+/* ===========================
+   Small Mobile (480px)
+=========================== */
+
+@media (max-width:480px) {
+
+    .right h1 {
+        font-size: 30px;
+    }
+
+    .left img,
+    .right5 img,
+    .jr img {
+        width: 220px;
+    }
+
+    .logo1 img,
+    .logo2 img,
+    .logo33 img {
+        width: 40px;
+    }
+
+    .items img,
+    .items5 img {
+        width: 30px;
+    }
+
+    .messi img {
+        width: 220px;
+    }
+
+    .navbahor h1 {
+        font-size: 28px;
+    }
+
+    .navbahor p {
+        width: 90%;
+        margin: auto;
+    }
+
+    .bek {
+        width: 130px;
+        font-size: 14px;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
